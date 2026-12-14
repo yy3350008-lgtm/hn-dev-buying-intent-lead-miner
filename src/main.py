@@ -35,7 +35,10 @@ HANDLE_RE = re.compile(r"(?:github\.com/|twitter\.com/|x\.com/|linkedin\.com/in/
 def strip_html(raw: str) -> str:
     if not raw:
         return ""
-    txt = BeautifulSoup(html.unescape(raw), "html.parser").get_text(" ", strip=True)
+    unesc = html.unescape(raw)
+    if "<" not in unesc:
+        return re.sub(r"\s+", " ", unesc).strip()
+    txt = BeautifulSoup(unesc, "html.parser").get_text(" ", strip=True)
     return re.sub(r"\s+", " ", txt).strip()
 
 
@@ -309,6 +312,13 @@ async def main() -> None:
             scored_items.sort(key=lambda x: (x["intentScore"], x["engagement"]), reverse=True)
 
             hn_cache: dict[str, dict[str, Any]] = {}
+            if enrich_authors:
+                unique_hn_authors = list({
+                    r["author"] for r in scored_items
+                    if r["platform"].startswith("HackerNews") and r["author"] not in ("anonymous", "deleted")
+                })
+                await asyncio.gather(*(enrich_hn_author(client, u, hn_cache) for u in unique_hn_authors))
+
             final_records: list[dict[str, Any]] = []
 
             for rec in scored_items:
@@ -318,7 +328,7 @@ async def main() -> None:
 
                 author_info = rec.get("preEnriched") or {"reputation": 0, "bio": "", "links": []}
                 if enrich_authors and rec["platform"].startswith("HackerNews"):
-                    author_info = await enrich_hn_author(client, rec["author"], hn_cache)
+                    author_info = hn_cache.get(rec["author"], author_info)
 
                 has_rich_lead = bool(author_info.get("links") or author_info.get("bio") or author_info.get("reputation", 0) >= 100)
                 if enrich_authors and has_rich_lead:
