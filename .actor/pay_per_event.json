@@ -1,0 +1,12 @@
+{
+  "intent-signal-extracted": {
+    "eventTitle": "Buying-Intent / Competitor-Churn Discussion Extracted & Scored",
+    "eventDescription": "Charged per social/developer thread or comment extracted, deduplicated, classified by buying-intent tier, and scored 0-100 ($4.00 per 1,000 intent signals).",
+    "eventPriceUsd": 0.004
+  },
+  "buyer-lead-enriched": {
+    "eventTitle": "High-Intent Author B2B Lead Profile & Outreach Hook Enriched",
+    "eventDescription": "Value-based B2B intelligence event charged when an author profile is enriched with public bio, website/GitHub/X links, karma/reputation, and a tailored SDR outreach hook ($4.00 per 1,000 enriched buyer leads).",
+    "eventPriceUsd": 0.004
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Hacker News, StackOverflow & Dev.to Buying-Intent Lead Miner Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keywords": {
+      "title": "Competitor, Category, or Pain-Point Keywords",
+      "type": "array",
+      "description": "Keywords, competitor names, or pain-point phrases to scan for buying intent, churn signals, and tool requests.",
+      "editor": "stringList",
+      "default": [
+        "web scraping alternative",
+        "MCP server",
+        "RAG chunking"
+      ],
+      "prefill": [
+        "web scraping alternative",
+        "MCP server",
+        "RAG chunking"
+      ]
+    },
+    "sources": {
+      "title": "Communities to Scan",
+      "type": "array",
+      "description": "Select developer & B2B tech communities to mine concurrently (hn_stories, hn_comments, devto, stackoverflow).",
+      "editor": "stringList",
+      "default": [
+        "hn_stories",
+        "hn_comments",
+        "devto",
+        "stackoverflow"
+      ]
+    },
+    "maxItemsPerKeyword": {
+      "title": "Max Signals per Keyword per Source",
+      "type": "integer",
+      "description": "Maximum matching threads/comments to evaluate per keyword per community.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "lookbackDays": {
+      "title": "Lookback Window (Days)",
+      "type": "integer",
+      "description": "Only include discussions posted within the last N days.",
+      "default": 90,
+      "minimum": 1,
+      "maximum": 730
+    },
+    "minIntentScore": {
+      "title": "Minimum Buying-Intent Score (0-100)",
+      "type": "integer",
+      "description": "Filter out low-signal chatter below this commercial intent threshold.",
+      "default": 20,
+      "minimum": 0,
+      "maximum": 95
+    },
+    "enrichAuthorProfiles": {
+      "title": "Enrich High-Intent Author Profiles (Website / GitHub / X / Bio)",
+      "type": "boolean",
+      "description": "Fetch public author bio, website, GitHub/Twitter handles, and reputation/karma for qualified leads.",
+      "default": true
+    }
+  },
+  "required": []
+}

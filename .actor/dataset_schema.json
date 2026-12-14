@@ -1,0 +1,83 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Buying-Intent Signals, Pain Points & Enriched B2B Author Leads",
+      "transformation": {
+        "fields": [
+          "intentScore",
+          "intentTier",
+          "platform",
+          "matchedKeyword",
+          "titleOrSnippet",
+          "intentSignals",
+          "authorHandle",
+          "authorReputation",
+          "authorPublicLinks",
+          "engagementCount",
+          "postedAtUtc",
+          "outreachHook",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "intentScore": {
+            "label": "Intent Score (0-100)",
+            "format": "number"
+          },
+          "intentTier": {
+            "label": "Intent Tier",
+            "format": "text"
+          },
+          "platform": {
+            "label": "Community",
+            "format": "text"
+          },
+          "matchedKeyword": {
+            "label": "Keyword",
+            "format": "text"
+          },
+          "titleOrSnippet": {
+            "label": "Discussion / Pain-Point",
+            "format": "text"
+          },
+          "intentSignals": {
+            "label": "Buying Triggers",
+            "format": "array"
+          },
+          "authorHandle": {
+            "label": "Author",
+            "format": "text"
+          },
+          "authorReputation": {
+            "label": "Karma / Rep",
+            "format": "number"
+          },
+          "authorPublicLinks": {
+            "label": "Author Links / Social",
+            "format": "array"
+          },
+          "engagementCount": {
+            "label": "Points + Replies",
+            "format": "number"
+          },
+          "postedAtUtc": {
+            "label": "Posted (UTC)",
+            "format": "text"
+          },
+          "outreachHook": {
+            "label": "AI SDR Outreach Angle",
+            "format": "text"
+          },
+          "url": {
+            "label": "Thread URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

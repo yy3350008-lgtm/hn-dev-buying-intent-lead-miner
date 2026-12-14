@@ -1,0 +1,26 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Hacker News, StackOverflow & Dev.to Buying-Intent Lead Miner Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Scored Buying-Intent Signals & Enriched B2B Leads Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "intentReport": {
+      "type": "string",
+      "title": "Executive Buying-Intent & Outreach Playbook (INTENT_INTELLIGENCE_REPORT.md)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/INTENT_INTELLIGENCE_REPORT.md"
+    },
+    "leadSummary": {
+      "type": "string",
+      "title": "Structured Buyer Lead & Pain-Point Matrix (INTENT_SUMMARY.json)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/INTENT_SUMMARY.json"
+    },
+    "billingTelemetry": {
+      "type": "string",
+      "title": "Pay-Per-Event Billing & Unit Telemetry (BILLING_TELEMETRY.json)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/BILLING_TELEMETRY.json"
+    }
+  }
+}
