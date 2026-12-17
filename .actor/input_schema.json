@@ -29,6 +29,11 @@
         "hn_comments",
         "devto",
         "stackoverflow"
+      ],
+      "prefill": [
+        "hackernews",
+        "stackoverflow",
+        "devto"
       ]
     },
     "maxItemsPerKeyword": {
@@ -37,7 +42,8 @@
       "description": "Maximum matching threads/comments to evaluate per keyword per community.",
       "default": 5,
       "minimum": 1,
-      "maximum": 50
+      "maximum": 50,
+      "prefill": 15
     },
     "lookbackDays": {
       "title": "Lookback Window (Days)",
@@ -45,7 +51,8 @@
       "description": "Only include discussions posted within the last N days.",
       "default": 90,
       "minimum": 1,
-      "maximum": 730
+      "maximum": 730,
+      "prefill": 30
     },
     "minIntentScore": {
       "title": "Minimum Buying-Intent Score (0-100)",
@@ -53,7 +60,8 @@
       "description": "Filter out low-signal chatter below this commercial intent threshold.",
       "default": 20,
       "minimum": 0,
-      "maximum": 95
+      "maximum": 95,
+      "prefill": 45
     },
     "enrichAuthorProfiles": {
       "title": "Enrich High-Intent Author Profiles (Website / GitHub / X / Bio)",

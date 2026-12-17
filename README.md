@@ -2,6 +2,8 @@
 
 Mine **Hacker News (stories & live comment threads), StackOverflow, and Dev.to** concurrently for **B2B SaaS buying intent, competitor-churn complaints, and developer tool requests** at **$3.00 per 1,000 leads** — scored `0–100` with enriched author profiles and ready-to-send SDR outreach hooks (**zero headless browser**).
 
+> **Free Tier Calculator**: Apify's **$5.00/mo free Starter credit** mines and scores **1,250 buying-intent & competitor-churn threads/month** across Hacker News, StackOverflow, and DEV.to (the prefilled 1-Click test costs **~$0.02**).
+
 > **Zero-Config 1-Click Test**: Click **Start** with the default keywords (`web scraping alternative`, `MCP server`, `RAG chunking`) to extract live `0–100` scored buying-intent threads, author GitHub/website links, and tailored outreach hooks in seconds.
 
 ## Real Output Sample (Dataset Row + Preview Table)
@@ -108,3 +110,8 @@ for lead in client.dataset(run["defaultDatasetId"]).iterate_items():
 
 ### 3. CRM & Outbound Automation
 Connect directly to Clay, HubSpot, Slack, n8n, Make, or `apify-b2b-rag-mcp-server` (`mine_developer_buying_intent_leads`) on an hourly or daily schedule for real-time buying-intent alerts.
+
+### 1-Command Claude Code CLI Setup
+```bash
+claude mcp add --transport sse apify-hn-dev-buying-intent-lead-miner "https://mcp.apify.com/sse?actors=ponderable_zeitgeist/hn-dev-buying-intent-lead-miner" --header "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+```
