@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "hn-dev-buying-intent-lead-miner",
-  "title": "Hacker News, StackOverflow & Dev.to Buying-Intent Lead Miner",
-  "description": "Mine Hacker News stories/comments, StackOverflow & Dev.to in parallel for B2B SaaS buying intent, competitor-churn signals & developer pain points ($3/1K) with 0-100 SDR outreach hooks.",
+  "title": "Hacker News, StackOverflow & Dev.to Intent Lead Scraper",
+  "description": "Mine Hacker News stories/comments, StackOverflow & Dev.to concurrently for B2B SaaS buying intent, competitor-churn complaints & tool requests ($4.00/1K qualified signals + $4.00/1K enriched author leads) with 0-100 scores and SDR outreach hooks.",
   "version": "0.0",
   "buildTag": "latest",
   "categories": [

@@ -1,6 +1,6 @@
-# Hacker News, StackOverflow & Dev.to Buying-Intent Lead Miner
+# Hacker News, StackOverflow & Dev.to Intent Lead Scraper
 
-Mine **Hacker News (stories & live comment threads), StackOverflow, and Dev.to** concurrently for **B2B SaaS buying intent, competitor-churn complaints, and developer tool requests** at **$3.00 per 1,000 leads** — scored `0–100` with enriched author profiles and ready-to-send SDR outreach hooks (**zero headless browser**).
+Mine **Hacker News (stories & live comment threads), StackOverflow, and Dev.to** concurrently for **B2B SaaS buying intent, competitor-churn complaints, and developer tool requests** at **$4.00 per 1,000 qualified intent signals** (`+$4.00/1K` enriched buyer leads) — scored `0–100` with enriched author profiles and ready-to-send SDR outreach hooks (**zero headless browser**).
 
 > **Free Tier Calculator**: Apify's **$5.00/mo free Starter credit** mines and scores **1,250 buying-intent & competitor-churn threads/month** across Hacker News, StackOverflow, and DEV.to (the prefilled 1-Click test costs **~$0.02**).
 
@@ -42,29 +42,6 @@ Mine **Hacker News (stories & live comment threads), StackOverflow, and Dev.to**
 - **Founder-Led & DevRel Social Selling**: Replace cold email blasts with high-signal responses to engineers actively evaluating tools in your category.
 - **Product Discovery & GTM Positioning**: Quantify recurring technical complaints across developer communities to sharpen landing pages and pricing tiers.
 
-## Sample Output
-```json
-{
-  "source": "hn_comments",
-  "matchedKeyword": "web scraping alternative",
-  "intentTier": "HIGH_BUYING_INTENT",
-  "intentCategory": "ALTERNATIVE_SEARCH",
-  "intentScore": 86,
-  "title": "Ask HN: Best lightweight scraping / Markdown pipeline for RAG in 2026?",
-  "url": "https://news.ycombinator.com/item?id=42419820",
-  "publishedAt": "2026-12-10T18:22:11Z",
-  "snippet": "We are migrating off headless browser scrapers because memory costs exploded. Looking for a pay-per-result Markdown + MCP API...",
-  "author": {
-    "username": "dev_infra_lead",
-    "karmaOrReputation": 4820,
-    "website": "https://example-ai-ops.dev",
-    "github": "https://github.com/dev-infra-lead",
-    "twitter": null
-  },
-  "outreachHook": "Reference their headless-browser memory cost bottleneck on HN and share a zero-browser pay-per-event Markdown benchmark."
-}
-```
-
 ## Transparent Pay-Per-Event (PPE) Pricing
 
 | Event | Unit Price | Per 1,000 Units | When Charged |
@@ -91,7 +68,7 @@ run = client.actor("ponderable_zeitgeist/hn-dev-buying-intent-lead-miner").call(
 })
 
 for lead in client.dataset(run["defaultDatasetId"]).iterate_items():
-    print(lead["intentScore"], lead["intentCategory"], lead["url"])
+    print(lead["intentScore"], lead["intentTier"], lead["url"])
 ```
 
 ### 2. Connect directly to Claude Desktop, Cursor, or Windsurf via Apify MCP
